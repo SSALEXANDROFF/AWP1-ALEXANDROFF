@@ -1,0 +1,112 @@
+    /* Línea fina debajo del logo */
+
+    :root {
+        --rojo: #ee3a39;
+        --grisoscuro: #5a5a5a;
+        --rosa: #eac1c2;
+        --grisclaro: #c0c0c0;
+        --blanco: #ffffff;
+    }
+
+    body {
+        justify-content: space-between;
+        background-color: #FFFDF6
+        
+    }
+
+    section {
+        background-color: rgb(255, 255, 255);
+        display: flex;
+        margin: 20px;
+        padding: 20px;
+        border-radius: 1rem;
+        column-gap: 30px;
+    }
+
+    div {
+        background-color: rgb(243, 217, 206);
+        border-radius: 1rem;
+        padding: 10px;
+        margin: 10px;
+        border: #000000;
+        border-width: 1px;
+        border-style: solid;
+    }
+
+    html {
+        font-size: 62,5%
+    }
+
+    h1 {
+        text-align: center;
+        font-weight: bold;
+        font-size: 2.5em;
+        font-family: "Lilita One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        color:#e05c5c
+    }
+
+    .linea-logo {
+        border: none;
+        border-bottom: 8px solid #e05c5c;
+        width: 900px;
+        margin: 30px auto 16px auto;
+        display: block;
+        }
+
+    h2 {
+        font-size: 2em;
+        font-weight: bold;
+        text-align: center;
+        border-bottom: 8px solid #e05c5c; 
+        padding-bottom: 5px;
+        font-family: "Lilita One", sans-serif;
+        color: #34393f;
+    }
+    .PORTADA {
+        border-radius: 1rem
+    }
+
+    .Logo {
+        margin-top: 40px;
+        margin-left: 2px;
+        position: relative;
+        top: 20px;
+        left: 40px;
+        
+    }
+    .Casa {
+        position: relative;
+        top: -25px;
+        left: 0px;
+    }
+
+    .navegacion_principal {
+            background-color: var(--blanco);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+    }
+
+    .Ubicacion {
+        position: relative;
+        top: 46px;
+        right: 205px;
+        width: 25px;
+    }
+
+    .contenedor {
+        background-color: #f3f2f2
+    }
+
+    span {
+        font-size: 1.3rem
+    }
+
+    .card--rojo
+
+
+
+
